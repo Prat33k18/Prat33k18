@@ -14,7 +14,7 @@
 <br>
 
 <p align="center">
-  Hi, I'm <b>Prathik</b> — a Full-Stack Java Developer passionate about building dynamic, scalable, and user-friendly web applications. I enjoy exploring new technologies, solving problems, and turning ideas into practical solutions. Beyond coding, I'm an avid gamer, always curious about the technology behind the games I play. I'm always eager to connect, collaborate, and grow in this ever-evolving tech world.
+  Hi, I'm <b>Prathik</b> — a Full-Stack Java Developer passionate about building dynamic, scalable, and user-friendly web applications. I enjoy exploring new technologies, solving problems and turning ideas into practical solutions. Beyond coding, I'm an avid gamer, always curious about the technology behind the games I play. I'm always eager to connect, collaborate and grow in this ever-evolving tech world.
 </p>
 
 <div align="center">
@@ -39,7 +39,7 @@
 
 - 🔭 Building full-stack applications using **Java (Spring Boot)** on the backend and **React.js / Next.js** on the frontend.
 - 🔐 Experienced in designing **RESTful APIs** and implementing **JWT-based authentication**.
-- 🗄️ Working with **MySQL, Hibernate, and relational database management**.
+- 🗄️ Working with **MySQL, Hibernate and relational database management**.
 - ☁️ Hands-on experience deploying applications using **Render, Vercel, and Railway**, with growing exposure to **AWS**.
 - 📚 Continuously exploring **Next.js, Playwright, CI/CD, and microservices fundamentals**.
 - 🎯 Goal: To become a better version of myself every day.
@@ -59,7 +59,6 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" title="Next.js" height="50" alt="Next.js">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" height="50" alt="HTML5">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" height="50" alt="CSS3">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" title="C" height="50" alt="C">&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring Boot" height="50" alt="Spring Boot">
 
 <br><br>
